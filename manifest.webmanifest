@@ -1,0 +1,17 @@
+{
+  "name": "Game Cheats — Cheat Code Archive",
+  "short_name": "Game Cheats",
+  "description": "A searchable archive of video game cheat codes.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11120f",
+  "theme_color": "#11120f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

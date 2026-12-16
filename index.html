@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11120f">
+    <meta name="description" content="Search a growing catalog of video game cheat codes.">
+    <title>Game Cheats — Cheat code archive</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Game Cheats home">
+        <span class="brand-mark" aria-hidden="true">GC</span>
+        <span>GAME<span class="brand-accent">CHEATS</span></span>
+      </a>
+      <span class="topbar-note"><span class="status-dot"></span> THE PLAYER'S ARCHIVE</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR SHORTCUT TO THE GOOD STUFF</p>
+          <h1 id="page-title">Break the rules.<br><span>Enjoy the game.</span></h1>
+          <p class="hero-description">The codes, combos, and secret inputs you came looking for — all in one place.</p>
+        </div>
+        <div class="hero-stats" aria-label="Catalog statistics">
+          <div><strong id="code-count">0</strong><span>CHEAT CODES</span></div>
+          <div><strong id="game-count">0</strong><span>GAMES</span></div>
+          <div><strong>∞</strong><span>WAYS TO PLAY</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="pixel-cube"><span>↑</span><span>↓</span><span>←</span><span>→</span></div>
+          <span class="art-spark spark-one">✳</span>
+          <span class="art-spark spark-two">✦</span>
+        </div>
+      </section>
+
+      <section class="catalog" aria-labelledby="catalog-heading">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">THE DATABASE</p>
+            <h2 id="catalog-heading">Find your cheat</h2>
+          </div>
+          <button class="favorites-toggle" id="favorites-toggle" type="button" aria-pressed="false">
+            <span aria-hidden="true">♡</span> Saved <span id="saved-count">0</span>
+          </button>
+        </div>
+
+        <label class="search-box" for="search-input">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Search a game, code, or effect..." autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+
+        <div class="filter-row">
+          <div class="filter-group" id="category-filters" aria-label="Filter by category"></div>
+          <label class="platform-filter">
+            <span class="sr-only">Filter by platform</span>
+            <select id="platform-select">
+              <option value="all">All platforms</option>
+            </select>
+            <span aria-hidden="true">⌄</span>
+          </label>
+        </div>
+
+        <div class="results-line">
+          <p id="results-label" aria-live="polite"></p>
+          <button class="clear-filters" id="clear-filters" type="button">Clear filters <span>↗</span></button>
+        </div>
+
+        <div class="cheat-grid" id="cheat-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">⌕</span>
+          <h3>No cheats found</h3>
+          <p>Try a different search or clear your filters.</p>
+          <button class="button-primary" id="empty-clear" type="button">Show all codes</button>
+        </div>
+      </section>
+
+      <aside class="notice">
+        <span class="notice-icon" aria-hidden="true">✦</span>
+        <p><strong>A growing collection.</strong> This starter archive features classic favorites, with more games and codes to come.</p>
+        <span class="notice-label">PLAYER POWER</span>
+      </aside>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">GC</span><span>GAME<span class="brand-accent">CHEATS</span></span></a>
+      <p>Made for players, by players. Use your powers wisely.</p>
+      <span class="footer-version">ARCHIVE / VOL. 001</span>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="cheats.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

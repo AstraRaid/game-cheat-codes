@@ -1,0 +1,222 @@
+window.CHEATS = [
+  {
+    id: "gta5-painkiller",
+    game: "Grand Theft Auto V",
+    year: 2013,
+    platforms: ["PC"],
+    category: "Player",
+    title: "Invincibility",
+    code: "PAINKILLER",
+    instructions: "Open the in-game console with the tilde (~) key, type the code, and press Enter. Effect lasts five minutes.",
+    tag: "GTA V"
+  },
+  {
+    id: "gta5-toolup",
+    game: "Grand Theft Auto V",
+    year: 2013,
+    platforms: ["PC"],
+    category: "Weapons",
+    title: "Weapons and ammo",
+    code: "TOOLUP",
+    instructions: "Open the in-game console with the tilde (~) key, type the code, and press Enter.",
+    tag: "GTA V"
+  },
+  {
+    id: "gta5-turtle",
+    game: "Grand Theft Auto V",
+    year: 2013,
+    platforms: ["PC"],
+    category: "Player",
+    title: "Max health and armor",
+    code: "TURTLE",
+    instructions: "Open the in-game console with the tilde (~) key, type the code, and press Enter.",
+    tag: "GTA V"
+  },
+  {
+    id: "gta5-highex",
+    game: "Grand Theft Auto V",
+    year: 2013,
+    platforms: ["PC"],
+    category: "Weapons",
+    title: "Explosive bullets",
+    code: "HIGHEX",
+    instructions: "Open the in-game console with the tilde (~) key, type the code, and press Enter.",
+    tag: "GTA V"
+  },
+  {
+    id: "gta5-catchme",
+    game: "Grand Theft Auto V",
+    year: 2013,
+    platforms: ["PC"],
+    category: "Player",
+    title: "Fast run",
+    code: "CATCHME",
+    instructions: "Open the in-game console with the tilde (~) key, type the code, and press Enter.",
+    tag: "GTA V"
+  },
+  {
+    id: "gta5-skyfall",
+    game: "Grand Theft Auto V",
+    year: 2013,
+    platforms: ["PC"],
+    category: "World",
+    title: "Fall from the sky",
+    code: "SKYFALL",
+    instructions: "Open the in-game console with the tilde (~) key, type the code, and press Enter.",
+    tag: "GTA V"
+  },
+  {
+    id: "gtasa-hesoyam",
+    game: "Grand Theft Auto: San Andreas",
+    year: 2004,
+    platforms: ["PC"],
+    category: "Player",
+    title: "Health, armor, and cash",
+    code: "HESOYAM",
+    instructions: "Enter the code during gameplay. It restores health, grants armor, and adds $250,000.",
+    tag: "GTA SA"
+  },
+  {
+    id: "gtasa-rocketman",
+    game: "Grand Theft Auto: San Andreas",
+    year: 2004,
+    platforms: ["PC"],
+    category: "Vehicles",
+    title: "Spawn a jetpack",
+    code: "ROCKETMAN",
+    instructions: "Enter the code during gameplay to equip a jetpack.",
+    tag: "GTA SA"
+  },
+  {
+    id: "gtasa-aezakmi",
+    game: "Grand Theft Auto: San Andreas",
+    year: 2004,
+    platforms: ["PC"],
+    category: "World",
+    title: "Never wanted",
+    code: "AEZAKMI",
+    instructions: "Enter the code during gameplay to prevent police from pursuing you.",
+    tag: "GTA SA"
+  },
+  {
+    id: "gtasa-fullclip",
+    game: "Grand Theft Auto: San Andreas",
+    year: 2004,
+    platforms: ["PC"],
+    category: "Weapons",
+    title: "Infinite ammo",
+    code: "FULLCLIP",
+    instructions: "Enter the code during gameplay for infinite ammunition without reloading.",
+    tag: "GTA SA"
+  },
+  {
+    id: "sims4-motherlode",
+    game: "The Sims 4",
+    year: 2014,
+    platforms: ["PC", "Mac"],
+    category: "Money",
+    title: "Add 50,000 Simoleons",
+    code: "motherlode",
+    instructions: "Open the cheat console with Ctrl+Shift+C (Command+Shift+C on Mac), type the code, and press Enter.",
+    tag: "SIMS 4"
+  },
+  {
+    id: "sims4-kaching",
+    game: "The Sims 4",
+    year: 2014,
+    platforms: ["PC", "Mac"],
+    category: "Money",
+    title: "Add 1,000 Simoleons",
+    code: "kaching",
+    instructions: "Open the cheat console with Ctrl+Shift+C (Command+Shift+C on Mac), type the code, and press Enter.",
+    tag: "SIMS 4"
+  },
+  {
+    id: "sims4-rosebud",
+    game: "The Sims 4",
+    year: 2014,
+    platforms: ["PC", "Mac"],
+    category: "Money",
+    title: "Add 1,000 Simoleons",
+    code: "rosebud",
+    instructions: "Open the cheat console with Ctrl+Shift+C (Command+Shift+C on Mac), type the code, and press Enter.",
+    tag: "SIMS 4"
+  },
+  {
+    id: "sims4-testingcheats",
+    game: "The Sims 4",
+    year: 2014,
+    platforms: ["PC", "Mac"],
+    category: "Gameplay",
+    title: "Enable testing cheats",
+    code: "testingcheats true",
+    instructions: "Open the cheat console with Ctrl+Shift+C (Command+Shift+C on Mac), enter the command, and press Enter.",
+    tag: "SIMS 4"
+  },
+  {
+    id: "doom-iddqd",
+    game: "Doom",
+    year: 1993,
+    platforms: ["PC"],
+    category: "Player",
+    title: "God mode",
+    code: "IDDQD",
+    instructions: "Type the code during a level to toggle invulnerability.",
+    tag: "DOOM"
+  },
+  {
+    id: "doom-idkfa",
+    game: "Doom",
+    year: 1993,
+    platforms: ["PC"],
+    category: "Weapons",
+    title: "All weapons, keys, and ammo",
+    code: "IDKFA",
+    instructions: "Type the code during a level to get all weapons, keys, and ammunition.",
+    tag: "DOOM"
+  },
+  {
+    id: "aoe2-rockon",
+    game: "Age of Empires II",
+    year: 1999,
+    platforms: ["PC"],
+    category: "Resources",
+    title: "1,000 stone",
+    code: "ROCK ON",
+    instructions: "Press Enter during a match, type the code in chat, and press Enter again.",
+    tag: "AGE OF EMPIRES II"
+  },
+  {
+    id: "aoe2-lumberjack",
+    game: "Age of Empires II",
+    year: 1999,
+    platforms: ["PC"],
+    category: "Resources",
+    title: "1,000 wood",
+    code: "LUMBERJACK",
+    instructions: "Press Enter during a match, type the code in chat, and press Enter again.",
+    tag: "AGE OF EMPIRES II"
+  },
+  {
+    id: "aoe2-cheese",
+    game: "Age of Empires II",
+    year: 1999,
+    platforms: ["PC"],
+    category: "Resources",
+    title: "1,000 food",
+    code: "CHEESE STEAK JIMMY'S",
+    instructions: "Press Enter during a match, type the code in chat, and press Enter again.",
+    tag: "AGE OF EMPIRES II"
+  },
+  {
+    id: "aoe2-robinhood",
+    game: "Age of Empires II",
+    year: 1999,
+    platforms: ["PC"],
+    category: "Resources",
+    title: "1,000 gold",
+    code: "ROBIN HOOD",
+    instructions: "Press Enter during a match, type the code in chat, and press Enter again.",
+    tag: "AGE OF EMPIRES II"
+  }
+];
