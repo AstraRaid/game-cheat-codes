@@ -383,5 +383,65 @@ window.CHEATS = [
     code: "/time set day",
     instructions: "Enable cheats or operator permission, open chat, and run the command.",
     tag: "MINECRAFT"
+  },
+  {
+    id: "blox-fruits-code-guide",
+    game: "Blox Fruits",
+    year: 2019,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Redeem",
+    title: "Find and redeem current codes",
+    code: "Check the in-game Codes menu",
+    copyable: false,
+    instructions: "Open the in-game code entry, then check the official developer group or game description for current codes. Codes can expire and may grant boosts or resets.",
+    tag: "BLOX FRUITS"
+  },
+  {
+    id: "steal-an-egg-code-guide",
+    game: "Steal an Egg",
+    year: 2025,
+    platforms: ["PC", "Mobile"],
+    category: "Redeem",
+    title: "Check experience-specific codes",
+    code: "Check the game's description",
+    copyable: false,
+    instructions: "Roblox experience codes are not universal. Check the current experience's description, official group, and in-game menus for any active codes.",
+    tag: "STEAL AN EGG"
+  },
+  {
+    id: "dress-to-impress-code-guide",
+    game: "Dress to Impress",
+    year: 2023,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Redeem",
+    title: "Redeem outfit codes",
+    code: "Use the in-game Codes menu",
+    copyable: false,
+    instructions: "Open the Codes menu in the lobby and enter an active official code. Codes are case-sensitive and event codes may expire; check official game announcements for current ones.",
+    tag: "DRESS TO IMPRESS"
+  },
+  {
+    id: "jujutsu-shenanigans-code-guide",
+    game: "Jujutsu Shenanigans",
+    year: 2022,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Redeem",
+    title: "Check for official code support",
+    code: "Check the game's current menus",
+    copyable: false,
+    instructions: "Code support and promotions can change. Check the experience's current menu, description, and official developer announcements; avoid third-party code generators.",
+    tag: "JUJUTSU SHENANIGANS"
+  },
+  {
+    id: "rivals-code-guide",
+    game: "RIVALS",
+    year: 2024,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Redeem",
+    title: "Redeem current RIVALS codes",
+    code: "Open the in-game Rewards menu",
+    copyable: false,
+    instructions: "Use the game's Rewards or Codes menu and check official RIVALS announcements for valid codes. Codes and rewards can expire or change.",
+    tag: "RIVALS"
   }
 ];

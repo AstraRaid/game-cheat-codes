@@ -124,6 +124,9 @@ kbd { border: 1px solid #3c3e36; color: #818278; border-radius: 4px; padding: 3p
 .cheat-card h3 { margin: 0 0 15px; overflow: hidden; font-size: 15px; font-weight: 600; letter-spacing: -.02em; text-overflow: ellipsis; white-space: nowrap; }
 .code-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 42px; padding: 0 10px; border: 1px dashed #46483b; background: #141510; border-radius: 6px; }
 .code-row code { overflow: hidden; color: var(--accent); font: 11px var(--mono); letter-spacing: .035em; text-overflow: ellipsis; white-space: nowrap; }
+.info-row { justify-content: flex-start; flex-wrap: wrap; }
+.code-info-label { flex: 0 0 auto; color: #85877b; font: 9px var(--mono); letter-spacing: .06em; }
+.info-row code { color: #d3d4c9; }
 .copy-button { flex: 0 0 auto; border: 0; background: transparent; color: #9c9e8e; font: 9px var(--mono); cursor: pointer; }
 .copy-button:hover { color: var(--accent); }
 .instructions { min-height: 43px; margin: 12px 0 14px; color: #a0a198; font-size: 11px; line-height: 1.55; }

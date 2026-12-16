@@ -51,7 +51,7 @@
       </button>`).join("");
 
     const platforms = [...new Set(window.CHEATS.flatMap((cheat) => cheat.platforms))].sort();
-    platformSelect.innerHTML += platforms.map((platform) =>
+    platformSelect.innerHTML = `<option value="all">All platforms</option>` + platforms.map((platform) =>
       `<option value="${escapeHtml(platform)}">${escapeHtml(platform)}</option>`).join("");
   }
 
@@ -70,6 +70,12 @@
 
     grid.innerHTML = filtered.map((cheat) => {
       const saved = favorites.has(cheat.id);
+      const codeRow = cheat.copyable === false
+        ? `<div class="code-row info-row"><span class="code-info-label">REDEEM GUIDE</span><code>${escapeHtml(cheat.code)}</code></div>`
+        : `<div class="code-row">
+            <code>${escapeHtml(cheat.code)}</code>
+            <button class="copy-button" type="button" data-copy="${escapeHtml(cheat.id)}" aria-label="Copy ${escapeHtml(cheat.code)}">COPY</button>
+          </div>`;
       return `
         <article class="cheat-card">
           <div class="card-top">
@@ -80,10 +86,7 @@
           </div>
           <p class="game-title">${escapeHtml(cheat.game)} <span>· ${cheat.year}</span></p>
           <h3>${escapeHtml(cheat.title)}</h3>
-          <div class="code-row">
-            <code>${escapeHtml(cheat.code)}</code>
-            <button class="copy-button" type="button" data-copy="${escapeHtml(cheat.id)}" aria-label="Copy ${escapeHtml(cheat.code)}">COPY</button>
-          </div>
+          ${codeRow}
           <p class="instructions">${escapeHtml(cheat.instructions)}</p>
           <div class="card-bottom">
             <span class="category-label">${escapeHtml(cheat.category)}</span>
@@ -93,7 +96,7 @@
     }).join("");
 
     const gameCount = new Set(filtered.map((cheat) => cheat.game)).size;
-    resultsLabel.textContent = `${filtered.length} ${filtered.length === 1 ? "CODE" : "CODES"}${filtered.length ? ` · ${gameCount} ${gameCount === 1 ? "GAME" : "GAMES"}` : ""}`;
+    resultsLabel.textContent = `${filtered.length} ${filtered.length === 1 ? "ENTRY" : "ENTRIES"}${filtered.length ? ` · ${gameCount} ${gameCount === 1 ? "GAME" : "GAMES"}` : ""}`;
     emptyState.hidden = filtered.length !== 0;
     grid.hidden = filtered.length === 0;
     document.getElementById("saved-count").textContent = favorites.size;
