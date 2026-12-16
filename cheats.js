@@ -218,5 +218,170 @@ window.CHEATS = [
     code: "ROBIN HOOD",
     instructions: "Press Enter during a match, type the code in chat, and press Enter again.",
     tag: "AGE OF EMPIRES II"
+  },
+  {
+    id: "roblox-console-execute",
+    game: "Roblox",
+    year: 2006,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Commands",
+    title: "Open the in-experience console",
+    code: "F9",
+    instructions: "Press F9 in many Roblox experiences on PC to open or close the developer console. Availability varies by experience.",
+    tag: "ROBLOX"
+  },
+  {
+    id: "roblox-shiftlock",
+    game: "Roblox",
+    year: 2006,
+    platforms: ["PC", "Mobile"],
+    category: "Gameplay",
+    title: "Toggle Shift Lock",
+    code: "Shift",
+    instructions: "Press Shift while a game enables Shift Lock to switch to third-person cursor-lock mode. It is controlled by the experience, not every game.",
+    tag: "ROBLOX"
+  },
+  {
+    id: "roblox-birthday",
+    game: "Roblox",
+    year: 2006,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Redeem",
+    title: "Official promo code redemption",
+    code: "Visit roblox.com/redeem",
+    instructions: "Sign in on the official Roblox redemption page and enter an active promo code. Availability and rewards vary by account and region.",
+    tag: "ROBLOX"
+  },
+  {
+    id: "roblox-studio-server",
+    game: "Roblox Studio",
+    year: 2006,
+    platforms: ["PC", "Mac"],
+    category: "Commands",
+    title: "Run server commands",
+    code: "/console",
+    instructions: "Open the command bar or Server Console in Studio to inspect and control your own test server. Commands depend on your Studio scripts.",
+    tag: "ROBLOX STUDIO"
+  },
+  {
+    id: "freefire-official-redeem",
+    game: "Garena Free Fire",
+    year: 2017,
+    platforms: ["Android", "iOS"],
+    category: "Redeem",
+    title: "Official reward code redemption",
+    code: "Use reward.ff.garena.com",
+    instructions: "Visit Garena's official Free Fire reward page, sign in with the linked account, enter a current 12-character code, and collect rewards in-game.",
+    tag: "FREE FIRE"
+  },
+  {
+    id: "genshin-official-redeem",
+    game: "Genshin Impact",
+    year: 2020,
+    platforms: ["PC", "Android", "iOS", "PS4", "PS5"],
+    category: "Redeem",
+    title: "Official livestream and event rewards",
+    code: "Use genshin.hoyoverse.com/en/gift",
+    instructions: "Use the official HoYoverse gift redemption page or in-game Settings > Account > Redeem. New promo codes are time-limited and region-specific.",
+    tag: "GENSHIN"
+  },
+  {
+    id: "minecraft-keepinventory",
+    game: "Minecraft",
+    year: 2011,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Commands",
+    title: "Keep items after death",
+    code: "/gamerule keepInventory true",
+    instructions: "Enable cheats in a world, open chat, and run this command. Java and Bedrock command availability and syntax can differ.",
+    tag: "MINECRAFT"
+  },
+  {
+    id: "minecraft-gamemodecreative",
+    game: "Minecraft",
+    year: 2011,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Commands",
+    title: "Switch to Creative mode",
+    code: "/gamemode creative",
+    instructions: "Enable cheats or have operator permission, open chat, and run the command. Bedrock may require targeting syntax.",
+    tag: "MINECRAFT"
+  },
+  {
+    id: "minecraft-weatherclear",
+    game: "Minecraft",
+    year: 2011,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Commands",
+    title: "Clear the weather",
+    code: "/weather clear",
+    instructions: "Enable cheats or use operator permission, open chat, and run the command.",
+    tag: "MINECRAFT"
+  },
+  {
+    id: "fortnite-creative-menu",
+    game: "Fortnite",
+    year: 2017,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "Gameplay",
+    title: "Open Creative inventory",
+    code: "Use the in-match Creative phone",
+    instructions: "In supported Fortnite Creative or UEFN islands, use the Creative inventory or phone device bound in your platform settings.",
+    tag: "FORTNITE"
+  },
+  {
+    id: "warzone-gamepad-aim",
+    game: "Call of Duty: Warzone",
+    year: 2020,
+    platforms: ["PC", "PS4", "PS5", "Xbox"],
+    category: "Gameplay",
+    title: "Reset aim assist settings",
+    code: "Settings > Controller > Aim Assist",
+    instructions: "Open Settings, select Controller, and review Aim Assist and ADS Sensitivity. This is an accessibility and control setting, not a cheat.",
+    tag: "WARZONE"
+  },
+  {
+    id: "eldenring-base",
+    game: "Elden Ring",
+    year: 2022,
+    platforms: ["PC", "PS4", "PS5", "Xbox"],
+    category: "Gameplay",
+    title: "Fast travel",
+    code: "Open Map > Site of Grace",
+    instructions: "Open the map and select an unlocked Site of Grace. Fast travel is unavailable during some encounters.",
+    tag: "ELDEN RING"
+  },
+  {
+    id: "baldursgate-td",
+    game: "Baldur's Gate 3",
+    year: 2023,
+    platforms: ["PC", "PS5", "Xbox"],
+    category: "Player",
+    title: "Show combat turn order",
+    code: "O",
+    instructions: "Press O during exploration or combat to toggle the nearby characters and turn-order display, depending on platform bindings.",
+    tag: "BG3"
+  },
+  {
+    id: "cyberpunk-tp",
+    game: "Cyberpunk 2077",
+    year: 2020,
+    platforms: ["PC", "PS4", "PS5", "Xbox"],
+    category: "World",
+    title: "Fast travel",
+    code: "Open Map > Fast Travel Dataterm",
+    instructions: "Open the map and select an unlocked fast travel point. Fast travel is unavailable while in restricted combat states.",
+    tag: "CYBERPUNK"
+  },
+  {
+    id: "minecraft-time-day",
+    game: "Minecraft",
+    year: 2011,
+    platforms: ["PC", "Mobile", "Console"],
+    category: "World",
+    title: "Set daytime",
+    code: "/time set day",
+    instructions: "Enable cheats or operator permission, open chat, and run the command.",
+    tag: "MINECRAFT"
   }
 ];

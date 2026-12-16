@@ -17,6 +17,8 @@ Then visit `http://localhost:8000`.
 
 ## Catalog scope
 
-The app ships with a small starter collection of verified classic codes, not
-an exhaustive index of every game. Add entries to `cheats.js` using the
-existing object shape to grow the catalog.
+The app ships with a starter collection covering classic titles and major
+active games. Promotional and event codes can expire or vary by region. Official
+redemption instructions are shown with those entries; Roblox experience codes
+vary by game and are not universal platform-wide codes. Add entries to
+`cheats.js` using the existing object shape to grow the catalog.

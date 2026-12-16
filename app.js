@@ -1,5 +1,5 @@
 (() => {
-  const categories = ["All codes", "Player", "Weapons", "Vehicles", "Money", "Resources", "World", "Gameplay"];
+  const categories = ["All codes", "Player", "Weapons", "Vehicles", "Money", "Resources", "World", "Gameplay", "Redeem", "Commands"];
   const favoriteKey = "game-cheats-favorites";
   const grid = document.getElementById("cheat-grid");
   const searchInput = document.getElementById("search-input");
@@ -112,7 +112,20 @@
     const cheat = window.CHEATS.find((entry) => entry.id === id);
     if (!cheat) return;
     try {
-      await navigator.clipboard.writeText(cheat.code);
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(cheat.code);
+      } else {
+        const textarea = document.createElement("textarea");
+        textarea.value = cheat.code;
+        textarea.setAttribute("readonly", "");
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        const copied = document.execCommand("copy");
+        textarea.remove();
+        if (!copied) throw new Error("Legacy clipboard copy failed.");
+      }
       announce(`Copied ${cheat.code}`);
     } catch (error) {
       console.error("Could not copy code.", error);
