@@ -1,4 +1,4 @@
-const CACHE_NAME = "game-cheats-v3";
+const CACHE_NAME = "game-cheats-v5";
 const APP_FILES = ["./", "./index.html", "./style.css", "./app.js", "./cheats.js", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", (event) => {

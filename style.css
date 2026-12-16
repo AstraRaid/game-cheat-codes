@@ -66,7 +66,7 @@ button { color: inherit; }
 .status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px #d7fd5577; }
 
 main { max-width: 1152px; margin: auto; padding: 0 32px 80px; }
-.hero { position: relative; min-height: 346px; padding: 61px 0 48px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; border-bottom: 1px solid var(--line); }
+.hero { position: relative; min-height: 390px; padding: 61px 0 130px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; border-bottom: 1px solid var(--line); }
 .hero-copy { position: relative; z-index: 1; max-width: 610px; }
 .eyebrow { color: var(--accent); margin: 0 0 17px; }
 h1 { margin: 0; font-size: clamp(42px, 6vw, 68px); line-height: .99; letter-spacing: -.065em; font-weight: 700; }
@@ -122,6 +122,8 @@ kbd { border: 1px solid #3c3e36; color: #818278; border-radius: 4px; padding: 3p
 .game-title { overflow: hidden; margin: 16px 0 6px; color: #85867d; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
 .game-title span { color: #62645b; }
 .cheat-card h3 { margin: 0 0 15px; overflow: hidden; font-size: 15px; font-weight: 600; letter-spacing: -.02em; text-overflow: ellipsis; white-space: nowrap; }
+.details-button { max-width: 100%; padding: 0; overflow: hidden; border: 0; background: transparent; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }
+.details-button:hover, .details-button:focus-visible { color: var(--accent); }
 .code-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 42px; padding: 0 10px; border: 1px dashed #46483b; background: #141510; border-radius: 6px; }
 .code-row code { overflow: hidden; color: var(--accent); font: 11px var(--mono); letter-spacing: .035em; text-overflow: ellipsis; white-space: nowrap; }
 .info-row { justify-content: flex-start; flex-wrap: wrap; }
@@ -150,6 +152,14 @@ footer p { color: #77796f; font-size: 10px; }
 .footer-version { color: #66685f; font-size: 9px; }
 .toast { position: fixed; z-index: 2; bottom: 22px; left: 50%; transform: translate(-50%, 12px); padding: 11px 16px; background: var(--accent); color: #17180f; border-radius: 7px; font-size: 12px; font-weight: 700; opacity: 0; pointer-events: none; transition: .2s ease; }
 .toast.visible { transform: translate(-50%, 0); opacity: 1; }
+.detail-dialog { position: fixed; width: min(520px, calc(100% - 32px)); max-height: min(80vh, 640px); padding: 28px; overflow: auto; border: 1px solid #494c3a; border-radius: 12px; background: #191a16; color: var(--text); box-shadow: 0 24px 90px #000b; }
+.detail-dialog::backdrop { background: #080906bd; backdrop-filter: blur(4px); }
+.detail-dialog .eyebrow { margin: 0 0 16px; }
+.detail-dialog .game-title { margin: 16px 0 7px; }
+.detail-dialog h2 { margin: 0 36px 18px 0; }
+.detail-dialog .instructions { min-height: 0; margin: 16px 0 22px; font-size: 13px; }
+.dialog-close { position: absolute; top: 15px; right: 16px; width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 7px; background: transparent; color: #b7b8ae; font-size: 22px; cursor: pointer; }
+.dialog-close:hover { color: var(--accent); border-color: #747d4b; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 @media (max-width: 850px) {
@@ -162,7 +172,7 @@ footer p { color: #77796f; font-size: 10px; }
   .topbar { height: 62px; padding: 0 20px; }
   .topbar-note { font-size: 8px; letter-spacing: .06em; }
   main { padding: 0 20px 55px; }
-  .hero { min-height: 360px; align-items: flex-start; padding-top: 49px; }
+  .hero { min-height: 360px; align-items: flex-start; padding: 49px 0 48px; }
   .hero-art { top: 82px; right: -138px; opacity: .23; }
   h1 { font-size: clamp(42px, 12vw, 58px); }
   .hero-description { max-width: 320px; font-size: 13px; }

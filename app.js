@@ -9,6 +9,7 @@
   const resultsLabel = document.getElementById("results-label");
   const emptyState = document.getElementById("empty-state");
   const toast = document.getElementById("toast");
+  const detailDialog = document.getElementById("cheat-dialog");
   let activeCategory = "All codes";
   let showFavorites = false;
   let favorites = loadFavorites();
@@ -85,7 +86,7 @@
               aria-pressed="${saved}">${saved ? "♥" : "♡"}</button>
           </div>
           <p class="game-title">${escapeHtml(cheat.game)} <span>· ${cheat.year}</span></p>
-          <h3>${escapeHtml(cheat.title)}</h3>
+          <h3><button class="details-button" type="button" data-details="${escapeHtml(cheat.id)}">${escapeHtml(cheat.title)}</button></h3>
           ${codeRow}
           <p class="instructions">${escapeHtml(cheat.instructions)}</p>
           <div class="card-bottom">
@@ -136,6 +137,38 @@
     }
   }
 
+  function openDetails(id) {
+    const cheat = window.CHEATS.find((entry) => entry.id === id);
+    if (!cheat) return;
+    document.getElementById("dialog-tag").textContent = cheat.tag;
+    document.getElementById("dialog-game").textContent = `${cheat.game} · ${cheat.year}`;
+    document.getElementById("dialog-title").textContent = cheat.title;
+    document.getElementById("dialog-instructions").textContent = cheat.instructions;
+    document.getElementById("dialog-category").textContent = cheat.category;
+    document.getElementById("dialog-platforms").textContent = cheat.platforms.join(" / ");
+    const codeRow = document.getElementById("dialog-code-row");
+    codeRow.replaceChildren();
+    if (cheat.copyable === false) {
+      const label = document.createElement("span");
+      label.className = "code-info-label";
+      label.textContent = "REDEEM GUIDE";
+      codeRow.append(label);
+    }
+    const code = document.createElement("code");
+    code.textContent = cheat.code;
+    codeRow.append(code);
+    if (cheat.copyable !== false) {
+      const copyButton = document.createElement("button");
+      copyButton.className = "copy-button";
+      copyButton.type = "button";
+      copyButton.dataset.dialogCopy = cheat.id;
+      copyButton.textContent = "COPY";
+      copyButton.setAttribute("aria-label", `Copy ${cheat.code}`);
+      codeRow.append(copyButton);
+    }
+    detailDialog.showModal();
+  }
+
   function clearFilters() {
     searchInput.value = "";
     platformSelect.value = "all";
@@ -178,6 +211,14 @@
     }
     const copyButton = event.target.closest("[data-copy]");
     if (copyButton) copyCode(copyButton.dataset.copy);
+    const detailsButton = event.target.closest("[data-details]");
+    if (detailsButton) openDetails(detailsButton.dataset.details);
+  });
+  document.querySelector(".dialog-close").addEventListener("click", () => detailDialog.close());
+  detailDialog.addEventListener("click", (event) => {
+    const copyButton = event.target.closest("[data-dialog-copy]");
+    if (copyButton) copyCode(copyButton.dataset.dialogCopy);
+    if (event.target === detailDialog) detailDialog.close();
   });
   document.addEventListener("keydown", (event) => {
     if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
